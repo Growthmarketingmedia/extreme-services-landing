@@ -11,7 +11,8 @@ function VariationA({ primary = "#00C6F3", accent = "#FF5B1F" }) {
 
   return (
     <div style={{
-      width: 1200,
+      width: "100%",
+      maxWidth: 1200,
       fontFamily: "'Inter', system-ui, sans-serif",
       color: ink,
       background: "#fff",
@@ -19,7 +20,7 @@ function VariationA({ primary = "#00C6F3", accent = "#FF5B1F" }) {
       overflow: "hidden",
     }}>
       {/* ============== TOP STRIP ============== */}
-      <div style={{
+      <div className="v-topstrip" style={{
         background: ink, color: "#fff",
         display: "flex", alignItems: "center", justifyContent: "space-between",
         padding: "10px 32px",
@@ -37,14 +38,14 @@ function VariationA({ primary = "#00C6F3", accent = "#FF5B1F" }) {
       </div>
 
       {/* ============== HERO ============== */}
-      <section style={{ padding: "40px 56px 56px", position: "relative" }}>
+      <section className="v-hero" style={{ padding: "40px 56px 56px", position: "relative" }}>
         {/* Brand mark */}
-        <div style={{ display: "flex", alignItems: "center", gap: 14, marginBottom: 32 }}>
+        <div className="v-brand" style={{ display: "flex", alignItems: "center", gap: 14, marginBottom: 32 }}>
           <img src="assets/logo.png" alt="Extreme Services" style={{ height: 56, width: "auto", display: "block" }} />
-          <span style={{ marginLeft: 4, fontSize: 11, color: "#6b7785", fontFamily: "'JetBrains Mono', monospace", letterSpacing: 1.5, paddingLeft: 14, borderLeft: `1px solid ${surface2}` }}>EST. ALABAMA · IICRC CERTIFIED</span>
+          <span className="v-brand-tag" style={{ marginLeft: 4, fontSize: 11, color: "#6b7785", fontFamily: "'JetBrains Mono', monospace", letterSpacing: 1.5, paddingLeft: 14, borderLeft: `1px solid ${surface2}` }}>EST. ALABAMA · IICRC CERTIFIED</span>
         </div>
 
-        <div style={{ display: "grid", gridTemplateColumns: "1.15fr 1fr", gap: 40, alignItems: "stretch" }}>
+        <div className="v-hero-grid" style={{ display: "grid", gridTemplateColumns: "1.15fr 1fr", gap: 40, alignItems: "stretch" }}>
           {/* LEFT — copy + price */}
           <div>
             <div style={{
@@ -57,7 +58,7 @@ function VariationA({ primary = "#00C6F3", accent = "#FF5B1F" }) {
               TODAY ONLY · 24 HOURS LEFT
             </div>
 
-            <h1 style={{
+            <h1 className="v-h1" style={{
               fontFamily: "'Bricolage Grotesque', sans-serif",
               fontSize: 84, lineHeight: 0.92, letterSpacing: -3.5,
               fontWeight: 800, margin: "0 0 24px",
@@ -73,14 +74,14 @@ function VariationA({ primary = "#00C6F3", accent = "#FF5B1F" }) {
             </p>
 
             {/* Massive price block */}
-            <div style={{
+            <div className="v-price-block" style={{
               display: "flex", alignItems: "flex-end", gap: 24, padding: "20px 24px",
               background: ink, borderRadius: 16, color: "#fff",
               marginBottom: 28,
             }}>
               <div>
                 <div style={{ fontFamily: "'JetBrains Mono', monospace", fontSize: 10, letterSpacing: 1.8, color: "#9aa6b2", marginBottom: 4 }}>FLAT RATE · 2 ROOMS</div>
-                <div style={{
+                <div className="v-price" style={{
                   fontFamily: "'Bricolage Grotesque', sans-serif",
                   fontSize: 96, lineHeight: 0.85, fontWeight: 800,
                   color: primary, letterSpacing: -4,
@@ -98,7 +99,7 @@ function VariationA({ primary = "#00C6F3", accent = "#FF5B1F" }) {
             </div>
 
             {/* CTAs */}
-            <div style={{ display: "flex", gap: 12, marginBottom: 28 }}>
+            <div className="v-cta-row" style={{ display: "flex", gap: 12, marginBottom: 28 }}>
               <a href="#book" style={{
                 background: accent, color: "#fff",
                 padding: "20px 32px", borderRadius: 10,
@@ -122,7 +123,7 @@ function VariationA({ primary = "#00C6F3", accent = "#FF5B1F" }) {
             </div>
 
             {/* Trust row */}
-            <div style={{ display: "flex", alignItems: "center", gap: 24, paddingTop: 20, borderTop: `1px solid ${surface2}` }}>
+            <div className="v-trust-row" style={{ display: "flex", alignItems: "center", gap: 24, paddingTop: 20, borderTop: `1px solid ${surface2}` }}>
               <div style={{ display: "flex", alignItems: "center", gap: 6, fontSize: 13, fontWeight: 600 }}>
                 <Icon name="badge" size={18} color={primary} />IICRC certified
               </div>
@@ -138,9 +139,9 @@ function VariationA({ primary = "#00C6F3", accent = "#FF5B1F" }) {
           </div>
 
           {/* RIGHT — visual stack */}
-          <div style={{ display: "flex", flexDirection: "column", gap: 16 }}>
+          <div className="v-hero-right" style={{ display: "flex", flexDirection: "column", gap: 16 }}>
             {/* Countdown card */}
-            <div style={{
+            <div className="v-countdown" style={{
               background: primary, borderRadius: 16, padding: "20px 24px",
               display: "flex", alignItems: "center", justifyContent: "space-between",
             }}>
@@ -163,7 +164,7 @@ function VariationA({ primary = "#00C6F3", accent = "#FF5B1F" }) {
             </div>
 
             {/* Hero photo */}
-            <div style={{
+            <div className="v-hero-photo" style={{
               position: "relative",
               borderRadius: 16,
               overflow: "hidden",
@@ -234,11 +235,11 @@ function VariationA({ primary = "#00C6F3", accent = "#FF5B1F" }) {
       </div>
 
       {/* ============== BENEFITS ============== */}
-      <section style={{ padding: "80px 56px", background: surface }}>
-        <div style={{ display: "grid", gridTemplateColumns: "1fr 2.4fr", gap: 56, alignItems: "start", marginBottom: 48 }}>
+      <section className="v-section" style={{ padding: "80px 56px", background: surface }}>
+        <div className="v-section-header" style={{ display: "grid", gridTemplateColumns: "1fr 2.4fr", gap: 56, alignItems: "start", marginBottom: 48 }}>
           <div>
             <div style={{ fontFamily: "'JetBrains Mono', monospace", fontSize: 11, letterSpacing: 1.8, color: "#6b7785", marginBottom: 12 }}>§ 02 — WHY US</div>
-            <h2 style={{
+            <h2 className="v-h2" style={{
               fontFamily: "'Bricolage Grotesque', sans-serif",
               fontSize: 56, lineHeight: 0.95, letterSpacing: -2, fontWeight: 800, margin: 0,
             }}>
@@ -250,7 +251,7 @@ function VariationA({ primary = "#00C6F3", accent = "#FF5B1F" }) {
           </p>
         </div>
 
-        <div style={{ display: "grid", gridTemplateColumns: "repeat(4, 1fr)", gap: 16 }}>
+        <div className="v-cards-4" style={{ display: "grid", gridTemplateColumns: "repeat(4, 1fr)", gap: 16 }}>
           {[
             { icon: "spray", n: "01", t: "Deep stains gone", d: "Wine, coffee, mud, pet accidents — pulled from the fiber, not just the surface." },
             { icon: "leaf", n: "02", t: "Safe for kids & pets", d: "Plant-based solutions, no harsh chemicals, no lingering smell." },
@@ -279,11 +280,11 @@ function VariationA({ primary = "#00C6F3", accent = "#FF5B1F" }) {
       </section>
 
       {/* ============== HOW IT WORKS ============== */}
-      <section style={{ padding: "80px 56px", background: "#fff" }}>
+      <section className="v-section" style={{ padding: "80px 56px", background: "#fff" }}>
         <div style={{ display: "flex", justifyContent: "space-between", alignItems: "flex-end", marginBottom: 48 }}>
           <div>
             <div style={{ fontFamily: "'JetBrains Mono', monospace", fontSize: 11, letterSpacing: 1.8, color: "#6b7785", marginBottom: 12 }}>§ 03 — PROCESS</div>
-            <h2 style={{
+            <h2 className="v-h2" style={{
               fontFamily: "'Bricolage Grotesque', sans-serif",
               fontSize: 56, lineHeight: 0.95, letterSpacing: -2, fontWeight: 800, margin: 0,
             }}>
@@ -296,7 +297,7 @@ function VariationA({ primary = "#00C6F3", accent = "#FF5B1F" }) {
             position: "absolute", top: 36, left: "12%", right: "12%", height: 2,
             background: `repeating-linear-gradient(90deg, ${primary} 0 8px, transparent 8px 16px)`,
           }} />
-          <div style={{ display: "grid", gridTemplateColumns: "repeat(3, 1fr)", gap: 24, position: "relative" }}>
+          <div className="v-process" style={{ display: "grid", gridTemplateColumns: "repeat(3, 1fr)", gap: 24, position: "relative" }}>
             {[
               { n: "01", icon: "calendar", t: "Book in 60 seconds", d: "Pick a window online or call. Instant confirmation, no quote-runaround." },
               { n: "02", icon: "truck", t: "We arrive on time", d: "Live ETA tracking. Insured tech in a branded truck — no surprises at the door." },
@@ -324,11 +325,11 @@ function VariationA({ primary = "#00C6F3", accent = "#FF5B1F" }) {
       </section>
 
       {/* ============== CREDIBILITY + GUARANTEE ============== */}
-      <section style={{ padding: "80px 56px", background: ink, color: "#fff" }}>
-        <div style={{ display: "grid", gridTemplateColumns: "1fr 1.1fr", gap: 56, alignItems: "flex-start", marginBottom: 56 }}>
+      <section className="v-section" style={{ padding: "80px 56px", background: ink, color: "#fff" }}>
+        <div className="v-section-header" style={{ display: "grid", gridTemplateColumns: "1fr 1.1fr", gap: 56, alignItems: "flex-start", marginBottom: 56 }}>
           <div>
             <div style={{ fontFamily: "'JetBrains Mono', monospace", fontSize: 11, letterSpacing: 1.8, color: primary, marginBottom: 12 }}>§ 04 — WHY TRUST US</div>
-            <h2 style={{
+            <h2 className="v-h2" style={{
               fontFamily: "'Bricolage Grotesque', sans-serif",
               fontSize: 56, lineHeight: 0.95, letterSpacing: -2, fontWeight: 800, margin: 0,
             }}>
@@ -342,7 +343,7 @@ function VariationA({ primary = "#00C6F3", accent = "#FF5B1F" }) {
         </div>
 
         {/* Credibility grid */}
-        <div style={{ display: "grid", gridTemplateColumns: "repeat(4, 1fr)", gap: 16, marginBottom: 16 }}>
+        <div className="v-cards-4" style={{ display: "grid", gridTemplateColumns: "repeat(4, 1fr)", gap: 16, marginBottom: 16 }}>
           {[
             { icon: "badge",  k: "IICRC",       l: "Certified technicians", d: "Trained to industry standard for textile cleaning & water restoration." },
             { icon: "shield", k: "INSURED",     l: "Fully covered",          d: "Liability + bonded. Your home is protected on every visit." },
@@ -371,7 +372,7 @@ function VariationA({ primary = "#00C6F3", accent = "#FF5B1F" }) {
         </div>
 
         {/* Big guarantee bar */}
-        <div style={{
+        <div className="v-guarantee-bar" style={{
           background: primary, color: ink, borderRadius: 16,
           padding: "32px 40px",
           display: "grid", gridTemplateColumns: "auto 1fr auto", gap: 32, alignItems: "center",
@@ -414,10 +415,10 @@ function VariationA({ primary = "#00C6F3", accent = "#FF5B1F" }) {
       </section>
 
       {/* ============== FORM + MAP ============== */}
-      <section id="book" style={{ padding: "80px 56px", background: surface }}>
-        <div style={{ display: "grid", gridTemplateColumns: "1.05fr 1fr", gap: 48, alignItems: "start" }}>
+      <section id="book" className="v-section" style={{ padding: "80px 56px", background: surface }}>
+        <div className="v-form-grid" style={{ display: "grid", gridTemplateColumns: "1.05fr 1fr", gap: 48, alignItems: "start" }}>
           {/* Form */}
-          <div style={{
+          <div className="v-form" style={{
             background: "#fff", borderRadius: 20, padding: "40px",
             border: `1px solid ${surface2}`,
             position: "relative", overflow: "hidden",
@@ -436,7 +437,7 @@ function VariationA({ primary = "#00C6F3", accent = "#FF5B1F" }) {
               Takes 30 seconds. We'll text you a confirmation within 5 minutes.
             </p>
 
-            <div style={{ display: "grid", gap: 14 }}>
+            <div className="v-form-fields" style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: 14 }}>
               {[
                 { label: "Full name", placeholder: "Jordan Reeves", span: 2 },
                 { label: "Phone", placeholder: "(205) 555-0142", span: 1 },
@@ -457,7 +458,7 @@ function VariationA({ primary = "#00C6F3", accent = "#FF5B1F" }) {
               ))}
             </div>
 
-            <div style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: 14, marginTop: 14 }}>
+            <div className="v-form-cta" style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: 14, marginTop: 14 }}>
               <button style={{
                 background: accent, color: "#fff", border: "none",
                 padding: "20px", borderRadius: 12, fontSize: 17, fontWeight: 700,
@@ -508,11 +509,11 @@ function VariationA({ primary = "#00C6F3", accent = "#FF5B1F" }) {
       </section>
 
       {/* ============== FAQ ============== */}
-      <section style={{ padding: "80px 56px", background: "#fff" }}>
-        <div style={{ display: "grid", gridTemplateColumns: "1fr 1.5fr", gap: 56 }}>
+      <section className="v-section" style={{ padding: "80px 56px", background: "#fff" }}>
+        <div className="v-faq-grid" style={{ display: "grid", gridTemplateColumns: "1fr 1.5fr", gap: 56 }}>
           <div>
             <div style={{ fontFamily: "'JetBrains Mono', monospace", fontSize: 11, letterSpacing: 1.8, color: "#6b7785", marginBottom: 12 }}>§ 07 — FAQ</div>
-            <h2 style={{
+            <h2 className="v-h2" style={{
               fontFamily: "'Bricolage Grotesque', sans-serif",
               fontSize: 56, lineHeight: 0.95, letterSpacing: -2, fontWeight: 800, margin: "0 0 24px",
             }}>
@@ -553,7 +554,7 @@ function VariationA({ primary = "#00C6F3", accent = "#FF5B1F" }) {
       </section>
 
       {/* ============== FINAL CTA ============== */}
-      <section style={{
+      <section className="v-section v-final" style={{
         padding: "80px 56px", background: primary,
         position: "relative", overflow: "hidden",
       }}>
@@ -565,7 +566,7 @@ function VariationA({ primary = "#00C6F3", accent = "#FF5B1F" }) {
           <div style={{ fontFamily: "'JetBrains Mono', monospace", fontSize: 11, letterSpacing: 1.8, color: ink, marginBottom: 16, opacity: 0.7 }}>
             ★ FINAL CALL ★ {cd.h}:{cd.m}:{cd.s} REMAINING ★
           </div>
-          <h2 style={{
+          <h2 className="v-final-h2" style={{
             fontFamily: "'Bricolage Grotesque', sans-serif",
             fontSize: 88, lineHeight: 0.9, letterSpacing: -3.5, fontWeight: 800, margin: "0 0 24px", color: ink,
           }}>
@@ -592,8 +593,8 @@ function VariationA({ primary = "#00C6F3", accent = "#FF5B1F" }) {
       </section>
 
       {/* ============== FOOTER ============== */}
-      <footer style={{ background: ink, color: "#9aa6b2", padding: "32px 56px", fontSize: 12, fontFamily: "'JetBrains Mono', monospace", letterSpacing: 0.5 }}>
-        <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center" }}>
+      <footer className="v-footer" style={{ background: ink, color: "#9aa6b2", padding: "32px 56px", fontSize: 12, fontFamily: "'JetBrains Mono', monospace", letterSpacing: 0.5 }}>
+        <div className="v-footer-row" style={{ display: "flex", justifyContent: "space-between", alignItems: "center" }}>
           <span>© 2026 EXTREME SERVICES · BIRMINGHAM AL</span>
           <span>LICENSED · INSURED · IICRC #042-9412</span>
         </div>
@@ -604,7 +605,7 @@ function VariationA({ primary = "#00C6F3", accent = "#FF5B1F" }) {
 
 const inp = (border, focus) => ({
   width: "100%", padding: "14px 16px",
-  fontSize: 15, fontFamily: "'Inter', sans-serif",
+  fontSize: 16, fontFamily: "'Inter', sans-serif",
   border: `1.5px solid ${border}`, borderRadius: 10,
   background: "#fff", color: "#0A1628",
   outline: "none", boxSizing: "border-box",

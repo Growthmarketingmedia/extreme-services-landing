@@ -3,3 +3,5 @@ design-extract/
 .DS_Store
 node_modules/
 *.log
+
+.vercel
