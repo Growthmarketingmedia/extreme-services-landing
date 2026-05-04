@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<title>Extreme Services — 2 Rooms for $120 · Birmingham AL Carpet Cleaning</title>
+<meta name="description" content="Birmingham AL carpet cleaning. 2 rooms for $120 — eco-friendly, dries in 1-2 hours, IICRC certified, fully insured. Same-day slots across the metro." />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<meta name="theme-color" content="#0A1628" />
+
+<link rel="icon" type="image/png" href="assets/logo.png" />
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..125,300..800&family=Inter:wght@400;500;600;700;800&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+  html, body { margin: 0; padding: 0; background: #f4f6f7; font-family: 'Inter', system-ui, sans-serif; }
+  * { box-sizing: border-box; }
+  @keyframes pulse {
+    0%, 100% { transform: scale(1); opacity: 1; }
+    50% { transform: scale(1.4); opacity: 0.6; }
+  }
+  @keyframes marquee {
+    from { transform: translateX(0); }
+    to { transform: translateX(-50%); }
+  }
+  @keyframes slideDown {
+    from { transform: translateY(-100%); }
+    to { transform: translateY(0); }
+  }
+  html { scroll-behavior: smooth; }
+  input:focus, select:focus { border-color: var(--focus, #00C6F3) !important; }
+  button { font-family: 'Inter', sans-serif; }
+
+  .page {
+    width: 1200px;
+    max-width: 100%;
+    margin: 0 auto;
+    background: #fff;
+    box-shadow: 0 0 0 1px #e5e7eb;
+  }
+
+  .sticky-cta {
+    position: fixed;
+    bottom: 16px;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 100;
+    display: flex;
+    gap: 8px;
+    background: #0A1628;
+    padding: 8px;
+    border-radius: 14px;
+    box-shadow: 0 18px 40px -12px rgba(0,0,0,0.4);
+  }
+  .sticky-cta a {
+    text-decoration: none;
+    font-weight: 700;
+    padding: 12px 18px;
+    border-radius: 8px;
+    font-size: 14px;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+  }
+</style>
+
+<script src="https://unpkg.com/react@18.3.1/umd/react.production.min.js" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/react-dom@18.3.1/umd/react-dom.production.min.js" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/@babel/standalone@7.29.0/babel.min.js" crossorigin="anonymous"></script>
+</head>
+<body>
+<div id="root"></div>
+
+<script type="text/babel" src="shared.jsx"></script>
+<script type="text/babel" src="variation-a.jsx"></script>
+
+<script type="text/babel" data-presets="env,react">
+const PRIMARY = "#00C6F3";
+const ACCENT  = "#036CB0";
+
+function StickyCTA({ accent }) {
+  return (
+    <div className="sticky-cta">
+      <a href="#book" style={{ background: accent, color: "#fff" }}>
+        <Icon name="arrow" size={14} strokeWidth={2.6} />
+        Claim $120 Deal
+      </a>
+      <a href={PHONE_HREF} style={{ background: "#fff", color: "#0A1628" }}>
+        <Icon name="phone" size={14} strokeWidth={2.6} />
+        Call
+      </a>
+    </div>
+  );
+}
+
+function App() {
+  React.useEffect(() => {
+    document.documentElement.style.setProperty("--focus", PRIMARY);
+  }, []);
+
+  return (
+    <>
+      <ExitRibbon primary={PRIMARY} accent={ACCENT} />
+      <div className="page">
+        <VariationA primary={PRIMARY} accent={ACCENT} />
+      </div>
+      <StickyCTA accent={ACCENT} />
+    </>
+  );
+}
+
+ReactDOM.createRoot(document.getElementById("root")).render(<App />);
+</script>
+</body>
+</html>
