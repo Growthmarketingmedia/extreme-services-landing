@@ -596,6 +596,7 @@ function VariationA({ primary = "#00C6F3", accent = "#FF5B1F" }) {
       <footer className="v-footer" style={{ background: ink, color: "#9aa6b2", padding: "32px 56px", fontSize: 12, fontFamily: "'JetBrains Mono', monospace", letterSpacing: 0.5 }}>
         <div className="v-footer-row" style={{ display: "flex", justifyContent: "space-between", alignItems: "center" }}>
           <span>© 2026 EXTREME SERVICES · BIRMINGHAM AL</span>
+          <span>8AM – 5PM · MONDAY TO SUNDAY</span>
           <span>LICENSED · INSURED · IICRC #042-9412</span>
         </div>
       </footer>
